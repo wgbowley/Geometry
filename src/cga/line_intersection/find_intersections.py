@@ -22,8 +22,8 @@ from cga.line_intersection.status_tree import StatusStructure
 
 
 def _normalize_line(line: Line) -> Line:
-    """ Normalizes the lines to ensure start is the higher point """
-    if line.start.y < line.end.y:
+    """ Normalizes the lines to ensure start is the lower point """
+    if line.start.y > line.end.y:
         return Line(line.end, line.start)
 
     if line.start.y == line.end.y and line.start.x > line.end.x:
@@ -182,10 +182,7 @@ def find_intersections(
     return intersections
 
 
-simple_test = [
-    Line(Point(5, 10), Point(0, 0)),
-    Line(Point(5, 10), Point(10, 0))
-]
+simple_test = [Line(Point(5, 10), Point(0, 0)), Line(Point(5, 10), Point(10, 0))]
 
 found = find_intersections(simple_test)
 print(f"Found {len(found)} intersection(s):")

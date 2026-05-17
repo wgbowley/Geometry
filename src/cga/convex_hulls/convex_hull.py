@@ -8,8 +8,7 @@ Description:
     Implementation of ConvexHull
     algorithm described in chapter 1.
 
-    This algorithm has a time complexity of
-    O(nlog(n))
+    This algorithm has a time complexity of O(nlog(n))
 """
 
 from cga.primitives.definitions import Point, Line, Orientation
@@ -19,8 +18,7 @@ from cga.primitives.order_clockwise import order_clockwise
 
 def _is_left(hull: list[Point]) -> bool:
     """
-    Returns True if the last three points make a
-    left turn or are collinear.
+    Returns True if the last three points make a left turn or are collinear.
     """
     length = len(hull)
     if length < 3:
@@ -28,21 +26,17 @@ def _is_left(hull: list[Point]) -> bool:
 
     A, B, C = hull[-3], hull[-2], hull[-1]
     AB = Line(A, B)
-
     return test_orientation(AB, C) != Orientation.RIGHT
 
 
 def _upper_hull(vertices: list[Point]) -> list[Point]:
-    """
-    Creates a upper hull for the full convex hull
-    """
+    """ Creates a upper hull for the full convex hull """
     upper = [vertices[0], vertices[1]]
 
     # Goes from index 2 upward to length of vertices
     for i in range(2, len(vertices)):
         upper.append(vertices[i])
-        # While the last three points make a left turn,
-        # remove the middle point
+        # While the last three points make a left turn, remove the middle point
         while _is_left(upper):
             del upper[len(upper) - 2]
 
@@ -50,17 +44,14 @@ def _upper_hull(vertices: list[Point]) -> list[Point]:
 
 
 def _lower_hull(vertices: list[Point]) -> list[Point]:
-    """
-    Creates a lower hull for the full convex hull
-    """
+    """ Creates a lower hull for the full convex hull """
     lower = [vertices[-1], vertices[-2]]
 
     # Goes from (n-2) downward to index 1
     for i in range(len(vertices) - 3, -1, -1):
         lower.append(vertices[i])
 
-        # While the last three points make a left turn,
-        # remove the middle point
+        # While the last three points make a left turn, remove the middle point
         while _is_left(lower):
             del lower[len(lower) - 2]
 
@@ -69,8 +60,7 @@ def _lower_hull(vertices: list[Point]) -> list[Point]:
 
 def convex_hull(vertices: list[Point]) -> list[Point]:
     """
-    Sorts the vertices by x-coordinate
-    and then creates two hulls (upper and lower).
+    Sorts the vertices by x-coordinate and then creates two hulls (upper and lower).
     And lastly combines them together
     """
     if len(vertices) <= 1:

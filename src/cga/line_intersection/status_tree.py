@@ -35,30 +35,31 @@ class Node:
 
 
 def _sweep_intersect(line: Line, sweep_y: float) -> float:
-    """ Finds the x-coordinate of intersection with the sweep line """
     ax, ay = line.start.x, line.start.y
     bx, by = line.end.x, line.end.y
 
-    # Primary: Vertical segment
-    if isclose(bx, ax):
+    # Assume normalized: ay >= by (higher or equal y at start)
+
+    # If sweep line above the segment -> no intersection
+    if sweep_y > ay:
+        return float('-inf')  # or raise, but for ordering we push left
+
+    # If sweep line below the entire segment -> no intersection
+    if sweep_y < by:
+        return float('inf')   # push right
+
+    # Vertical
+    if isclose(ax, bx):
         return ax
 
-    delta_y = by - ay
-    delta_x = bx - ax
+    # Horizontal (ay == by)
+    if isclose(ay, by):
+        # sweep_y between ay and by (i.e. on it)
+        return ax  # or min/max, but consistent; often leftmost
 
-    # Secondary: Horizontal Segment
-    if isclose(delta_y, 0.0):
-        return min(ax, bx)
-
-        # if isclose(ay, sweep_y):
-        #     # Returns leftmost x-coordinate for consistent ordering
-        #     return min(ax, bx)
-        # msg = "Horizontal segment does not intersect sweep line"
-        # raise ValueError(msg)
-
-    # Tertiary: Standard segment
-    x = ax + (sweep_y - ay) * (delta_x / delta_y)
-    return x
+    # General case
+    t = (sweep_y - ay) / (by - ay)
+    return ax + t * (bx - ax)
 
 
 def _get_dx_dy(line: Line) -> float:

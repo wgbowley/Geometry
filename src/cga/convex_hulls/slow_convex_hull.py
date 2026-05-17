@@ -5,12 +5,11 @@ Version: 0.1
 Date: 2025-09-26
 
 Description:
-    Implementation of SlowConvexHull
-    algorithm described in chapter 1.
+    Implementation of SlowConvexHull algorithm 
+    described in chapter 1.
 
-    This algorithm has a time complexity of
-    O(n^3), which makes it practically usable
-    for large sets
+    This algorithm has a time complexity of O(n^3), 
+    which makes it impractical for large sets
 """
 
 from cga.primitives.definitions import Point, Line, Orientation

@@ -1,5 +1,8 @@
 """
-Install script -> Just do pip install -e .  (for editing)
+Filename: setup.py
+
+Description: 
+    Local development / editable install for computational geometry problems
 """
 
 from setuptools import setup, find_packages
