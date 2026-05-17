@@ -1,8 +1,5 @@
 """
 Filename: get_intersection.py
-Author: William Bowley
-Version: 0.1
-Date: 2026-01-06
 
 Description:
     Determines if two line segments intersect,

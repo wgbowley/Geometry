@@ -1,8 +1,5 @@
 """
 Filename: definitions.py
-Author: William Bowley
-Version: 0.1
-Date: 2025-09-26
 
 Description:
     This file defines enums that are used

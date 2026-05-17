@@ -1,8 +1,5 @@
 """
 Filename: orientation_test.py
-Author: William Bowley
-Version: 0.1
-Date: 2025-09-26
 
 Description:
     Determines the orientation of a point relative to a

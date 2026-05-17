@@ -1,8 +1,5 @@
 """
 Filename: slow_convex_hull.py
-Author: William Bowley
-Version: 0.1
-Date: 2025-09-26
 
 Description:
     Implementation of SlowConvexHull algorithm 

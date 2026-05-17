@@ -1,8 +1,5 @@
 """
 Filename: order_clockwise.py
-Author: William Bowley
-Version: 0.1
-Date: 2025-09-26
 
 Description:
     Orders a list of point object

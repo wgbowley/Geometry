@@ -1,8 +1,5 @@
 """
 Filename: convex_hull.py
-Author: William Bowley
-Version: 0.1
-Date: 2025-11-02
 
 Description:
     Implementation of ConvexHull
