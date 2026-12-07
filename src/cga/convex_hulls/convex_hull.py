@@ -81,5 +81,6 @@ if __name__ == "__main__":
         Point(0.5, 0.5),
         Point(0.2, 0.8)
     ]
+
     output = convex_hull(points)
     print("Convex Hull:", output)

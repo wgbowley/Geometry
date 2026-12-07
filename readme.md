@@ -1,16 +1,13 @@
-## Computational Geometry Algorithms
 
-**Author:** William Bowley  
-**Description:** Implementations of algorithms from *Computational Geometry* by Mark de Berg et al.
+### Overview
 
-![Python Version](https://img.shields.io/badge/python-3.10+-ba181b)
-![WIP](https://img.shields.io/badge/status-WIP-f5f3f4)
-![License](https://img.shields.io/badge/license-MIT-ba181b)
+![Python Version](https://img.shields.io/badge/Python-3.10%2B-006D77?style=flat-square)
+![WIP](https://img.shields.io/badge/status-WIP-E14F4C?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-006D77?style=flat-square)
 
-## Overview
-This repository contains python implementations of several computational geometry algorithms from Mark de Berg et al. They are intended for learning and experimentation only, and may serve as a reference for future work into classical computational or differential geometry. All algorithms are written from scratch with no external imports, includes data structures also.
+This repository contains python implementations of several computational geometry algorithms from Mark de Berg et al. They are for teaching the computational methods via no externally imported data structures or algorithms.
 
-## Implementations
+#### Implementations
 
 | Chapter | Algorithm | Complexity | Status | Link |
 | :--- | :--- | :--- | :--- | :--- |
@@ -18,13 +15,4 @@ This repository contains python implementations of several computational geometr
 | **Ch 1** | Convex Hull | $O(n \log n)$ |  Completed | [`convex_hull.py`](/src/cga/convex_hulls/convex_hull.py.py) |
 | **Ch 2** | Bentley-Ottmann Intersection | $O((n+k) \log n)$ | WIP | [`find_intersections.py`](/src/cga/line_intersection/find_intersections.py) |
 
-
-## Installation
-
-```bash
-# Install locally via setup-tools:
-git clone https://github.com/wgbowley/Computational-Geometry-Problems.git
-cd Computational-Geometry-Problems
-pip install -e .
-```
- 
+---
