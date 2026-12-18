@@ -15,7 +15,7 @@ import sys
 from math import isclose
 from dataclasses import dataclass
 
-from cga.primitives.definitions import Line, Point
+from deberg.primitives.definitions import Line, Point
 
 
 # Imports system epsilon for floats

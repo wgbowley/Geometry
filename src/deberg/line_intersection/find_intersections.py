@@ -11,11 +11,11 @@ Description:
     sensitive algorithm
 """
 
-from cga.primitives.definitions import Line, Point
-from cga.primitives.get_intersection import get_intersection
+from deberg.primitives.definitions import Line, Point
+from deberg.primitives.get_intersection import get_intersection
 
-from cga.line_intersection.event_queue import EventQueue, EventType, Node
-from cga.line_intersection.status_tree import StatusStructure
+from deberg.line_intersection.event_queue import EventQueue, EventType, Node
+from deberg.line_intersection.status_tree import StatusStructure
 
 
 def _normalize_line(line: Line) -> Line:

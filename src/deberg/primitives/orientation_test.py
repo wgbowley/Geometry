@@ -11,21 +11,11 @@ Description:
         - Collinear with the line
 """
 
-from cga.primitives.definitions import Point, Line, Orientation
+from deberg.primitives.definitions import Point, Line, Orientation
 
 
-def test_orientation(
-    AB: Line,
-    P: Point
-) -> Orientation:
-    """
-    Determines the orientation of a point P relative to
-    directed line AB
-
-    Args:
-        AB: Line dataclass
-        P: Point dataclass
-    """
+def test_orientation(AB: Line, P: Point) -> Orientation:
+    """ Determines the orientation of a point P relative to directed line AB """
     a = AB.start.x, AB.start.y
     b = AB.end.x, AB.end.y
     p = P.x, P.y
@@ -35,7 +25,8 @@ def test_orientation(
 
     if val > 0:
         return Orientation.LEFT
-    elif val < 0:
+
+    if val < 0:
         return Orientation.RIGHT
-    else:
-        return Orientation.COLLINEAR
+
+    return Orientation.COLLINEAR

@@ -9,9 +9,9 @@ Description:
     which makes it impractical for large sets
 """
 
-from cga.primitives.definitions import Point, Line, Orientation
-from cga.primitives.orientation_test import test_orientation
-from cga.primitives.order_clockwise import order_clockwise
+from deberg.primitives.definitions import Point, Line, Orientation
+from deberg.primitives.orientation_test import test_orientation
+from deberg.primitives.order_clockwise import order_clockwise
 
 
 def slow_convex_hull(vertices: list[Point]) -> list[Point]:

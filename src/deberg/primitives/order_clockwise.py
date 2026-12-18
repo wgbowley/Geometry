@@ -7,13 +7,11 @@ Description:
 """
 
 from math import atan2
-from cga.primitives.definitions import Point
+from deberg.primitives.definitions import Point
 
 
 def order_clockwise(points: list[Point]) -> list[Point]:
-    """
-    Orders a list of point object in clockwise order
-    """
+    """ Orders a list of point object in clockwise order """
     cx = sum(p.x for p in points) / len(points)
     cy = sum(p.y for p in points) / len(points)
 

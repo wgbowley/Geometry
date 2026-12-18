@@ -11,7 +11,7 @@ Description:
 
 from enum import Enum, auto
 from dataclasses import dataclass
-from cga.primitives.definitions import Point, Line
+from deberg.primitives.definitions import Point, Line
 
 
 class EventType(Enum):

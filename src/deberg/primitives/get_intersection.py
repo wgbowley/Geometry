@@ -8,7 +8,7 @@ Description:
 
 
 from typing import Optional
-from cga.primitives.definitions import Point, Line
+from deberg.primitives.definitions import Point, Line
 
 
 def get_intersection(l1: Line, l2: Line) -> Optional[Point]:

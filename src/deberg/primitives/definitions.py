@@ -12,34 +12,25 @@ from dataclasses import dataclass
 
 @dataclass
 class Point:
-    """
-    Representation of a point
-    with the cartesian coordinate system
-    """
+    """ Representation of a point with the cartesian system """
     x: float
     y: float
 
 
 @dataclass
 class Line:
-    """
-    Representation of a directed line system
-    """
+    """ Representation of a directed line system """
     start: Point
     end: Point
 
     def __hash__(self) -> int:
         """ Hash based on start and end point """
-        point_tuples = {
-            (p.x, p.y) for p in (self.start, self.end)
-        }
+        point_tuples = {(p.x, p.y) for p in (self.start, self.end)}
         return hash(frozenset(point_tuples))
 
 
 class Orientation(Enum):
-    """
-    Orientation types
-    """
+    """ Orientation types """
     LEFT = auto()
     RIGHT = auto()
     COLLINEAR = auto()

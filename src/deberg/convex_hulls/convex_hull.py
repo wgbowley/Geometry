@@ -8,9 +8,9 @@ Description:
     This algorithm has a time complexity of O(nlog(n))
 """
 
-from cga.primitives.definitions import Point, Line, Orientation
-from cga.primitives.orientation_test import test_orientation
-from cga.primitives.order_clockwise import order_clockwise
+from deberg.primitives.definitions import Point, Line, Orientation
+from deberg.primitives.orientation_test import test_orientation
+from deberg.primitives.order_clockwise import order_clockwise
 
 
 def _is_left(hull: list[Point]) -> bool:
