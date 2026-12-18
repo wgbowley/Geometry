@@ -1,2 +1,13 @@
+# .pylintrc
+
 [MESSAGES CONTROL]
-disable = C0103 # Conform to snake_case naming convection
+disable = 
+    C0103           # Conform to snake_case naming convection
+
+[MASTER]
+ignore-paths=
+    ^.*\.pyi$,                  # Ignore Python stub files
+    examples/introduction\.py$  # Ignore this specific example file
+
+[FORMAT]
+max-line-length=100             # Maximum number of characters on a single line

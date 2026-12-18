@@ -1,18 +1,11 @@
-"""
-Filename: setup.py
-
-Description: 
-    Local development / editable install for computational geometry problems
-"""
+""" Filename: setup.py """
 
 from setuptools import setup, find_packages
 
 setup(
     name='cga',
     version='0.1',
-    description=(
-        'library of computational geometry implementations'
-    ),
+    description='library of computational geometry implementations',
     author='William Bowley',
     author_email='wgrantbowley@gmail.com',
     packages=find_packages(where="src"),

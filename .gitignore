@@ -1,7 +1,10 @@
-*.txt
+# .gitignore
 *.pyc
+*.log
+*.coverage
+*.aux
+*.fls
+*.gz
+*.nbi
+*.nbc
 
-/cgp.egg-info
-/CGA.egg-info
-
-Computational_geometry.egg-info/PKG-INFO

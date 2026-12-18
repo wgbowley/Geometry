@@ -6,6 +6,7 @@
     "Bowley",
     "nlog",
     "Pybind11",
-    "Ottmann"
+    "Ottmann",
+    "pylintrc"
   ]
 }
