@@ -2,7 +2,7 @@
 
 [MESSAGES CONTROL]
 disable = 
-    C0103           # Conform to snake_case naming convection
+    C0103                       # Conform to snake_case naming convection
 
 [MASTER]
 ignore-paths=
