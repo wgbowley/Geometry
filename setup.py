@@ -3,7 +3,7 @@
 from setuptools import setup, find_packages
 
 setup(
-    name='cga',
+    name='deberg',
     version='0.1',
     description='library of computational geometry implementations',
     author='William Bowley',

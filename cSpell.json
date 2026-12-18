@@ -2,11 +2,11 @@
   "version": "0.2",
   "language": "en-US",
   "words": [
-    "William",
     "Bowley",
     "nlog",
-    "Pybind11",
+    "deberg",
     "Ottmann",
-    "pylintrc"
+    "pylintrc",
+    "numba"
   ]
 }
